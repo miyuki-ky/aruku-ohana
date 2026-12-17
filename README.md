@@ -63,6 +63,10 @@ https://miyuki-ky.github.io/aruku-ohana/
 
 お花の絵は画像ファイルを使わず、コードで描いています。
 
+## 設計ドキュメント
+
+要件定義書・基本設計書・詳細設計書・データ設計書・iOS連携仕様書・テスト仕様書は [`docs/`](docs/README.md) にあります。
+
 ## 作り方について
 
 Claude（Anthropic）と相談しながら作りました。
